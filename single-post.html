@@ -1,0 +1,554 @@
+<html lang="en" class="dark" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lms | الرئيسية</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+   <!-- font-awesome icon 4 CDN -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <!-- Google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+  href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+  rel="stylesheet">
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+    <link rel="stylesheet" href="dist/assets/css/styles.css">
+
+</head>
+
+<body>
+
+
+  <!-- Start Navbar Section -->
+  <nav class="bg-white border-b-gray-200 dark:bg-slate-800 drop-shadow-md sticky top-0 blur-backdrop-sm z-[999]">
+    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+      <a href="../index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="dist/assets/img/logo.png" class="h-[50] " alt="Lms Logo" />
+      </a>
+      <div class="flex items-center md:order-2 space-x-1 md:space-x-0 rtl:space-x-reverse">
+
+        <button type="button" data-dropdown-toggle="language-dropdown-menu"
+          class="inline-flex items-center font-medium justify-center px-4 py-2 text-sm text-gray-900 dark:text-white rounded-lg cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-700 dark:hover:text-white">
+          <svg class="w-5 h-5 rounded-full me-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 3900 3900">
+            <path fill="#b22234" d="M0 0h7410v3900H0z" />
+            <path d="M0 450h7410m0 600H0m0 600h7410m0 600H0m0 600h7410m0 600H0" stroke="#fff" stroke-width="300" />
+            <path fill="#3c3b6e" d="M0 0h2964v2100H0z" />
+            <g fill="#fff">
+              <g id="d">
+                <g id="c">
+                  <g id="e">
+                    <g id="b">
+                      <path id="a" d="M247 90l70.534 217.082-184.66-134.164h228.253L176.466 307.082z" />
+                      <use xlink:href="#a" y="420" />
+                      <use xlink:href="#a" y="840" />
+                      <use xlink:href="#a" y="1260" />
+                    </g>
+                    <use xlink:href="#a" y="1680" />
+                  </g>
+                  <use xlink:href="#b" x="247" y="210" />
+                </g>
+                <use xlink:href="#c" x="494" />
+              </g>
+              <use xlink:href="#d" x="988" />
+              <use xlink:href="#c" x="1976" />
+              <use xlink:href="#e" x="2470" />
+            </g>
+          </svg>
+          English (US)
+        </button>
+        <!-- Dropdown -->
+        <a href="#login.html"
+          class="text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none rounded-lg text-sm p-2.5 flex items-center font-medium justify-center px-4 py-2  dark:hover:text-white gap-2">
+          <i class="fa-regular fa-circle-user text-xl"></i> تسجيل دخول
+        </a>
+        <div
+          class="z-50 hidden my-4 text-base list-none bg-white divide-y divide-slate-100 rounded-lg shadow-sm dark:bg-slate-700"
+          id="language-dropdown-menu">
+          <ul class="py-2 font-medium" role="none">
+            <li>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-slate-700 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-600 dark:hover:text-white"
+                role="menuitem">
+                <div class="inline-flex items-center">
+                  <svg aria-hidden="true" class="h-3.5 w-3.5 rounded-full me-2" xmlns="http://www.w3.org/2000/svg"
+                    id="flag-icon-css-us" viewBox="0 0 512 512">
+                    <g fill-rule="evenodd">
+                      <g stroke-width="1pt">
+                        <path fill="#bd3d44"
+                          d="M0 0h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0z"
+                          transform="scale(3.9385)" />
+                        <path fill="#fff"
+                          d="M0 10h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0z"
+                          transform="scale(3.9385)" />
+                      </g>
+                      <path fill="#192f5d" d="M0 0h98.8v70H0z" transform="scale(3.9385)" />
+                      <path fill="#fff"
+                        d="M8.2 3l1 2.8H12L9.7 7.5l.9 2.7-2.4-1.7L6 10.2l.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8H45l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7L74 8.5l-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9L92 7.5l1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm-74.1 7l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7H65zm16.4 0l1 2.8H86l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm-74 7l.8 2.8h3l-2.4 1.7.9 2.7-2.4-1.7L6 24.2l.9-2.7-2.4-1.7h3zm16.4 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8H45l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9L92 21.5l1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm-74.1 7l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7H65zm16.4 0l1 2.8H86l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm-74 7l.8 2.8h3l-2.4 1.7.9 2.7-2.4-1.7L6 38.2l.9-2.7-2.4-1.7h3zm16.4 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8H45l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9L92 35.5l1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm-74.1 7l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7H65zm16.4 0l1 2.8H86l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm-74 7l.8 2.8h3l-2.4 1.7.9 2.7-2.4-1.7L6 52.2l.9-2.7-2.4-1.7h3zm16.4 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8H45l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9L92 49.5l1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm-74.1 7l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7H65zm16.4 0l1 2.8H86l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm-74 7l.8 2.8h3l-2.4 1.7.9 2.7-2.4-1.7L6 66.2l.9-2.7-2.4-1.7h3zm16.4 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8H45l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9L92 63.5l1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9z"
+                        transform="scale(3.9385)" />
+                    </g>
+                  </svg>
+                  English (US)
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white"
+                role="menuitem">
+                <div class="inline-flex items-center">
+                  <svg class="h-3.5 w-3.5 rounded-full me-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                    id="flag-icon-css-de" viewBox="0 0 512 512">
+                    <path fill="#ffce00" d="M0 341.3h512V512H0z" />
+                    <path d="M0 0h512v170.7H0z" />
+                    <path fill="#d00" d="M0 170.7h512v170.6H0z" />
+                  </svg>
+                  Deutsch
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white"
+                role="menuitem">
+                <div class="inline-flex items-center">
+                  <svg class="h-3.5 w-3.5 rounded-full me-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                    id="flag-icon-css-it" viewBox="0 0 512 512">
+                    <g fill-rule="evenodd" stroke-width="1pt">
+                      <path fill="#fff" d="M0 0h512v512H0z" />
+                      <path fill="#009246" d="M0 0h170.7v512H0z" />
+                      <path fill="#ce2b37" d="M341.3 0H512v512H341.3z" />
+                    </g>
+                  </svg>
+                  Italiano
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white"
+                role="menuitem">
+                <div class="inline-flex items-center">
+                  <svg class="h-3.5 w-3.5 rounded-full me-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink" id="flag-icon-css-cn" viewBox="0 0 512 512">
+                    <defs>
+                      <path id="a" fill="#ffde00" d="M1-.3L-.7.8 0-1 .6.8-1-.3z" />
+                    </defs>
+                    <path fill="#de2910" d="M0 0h512v512H0z" />
+                    <use width="30" height="20" transform="matrix(76.8 0 0 76.8 128 128)" xlink:href="#a" />
+                    <use width="30" height="20" transform="rotate(-121 142.6 -47) scale(25.5827)" xlink:href="#a" />
+                    <use width="30" height="20" transform="rotate(-98.1 198 -82) scale(25.6)" xlink:href="#a" />
+                    <use width="30" height="20" transform="rotate(-74 272.4 -114) scale(25.6137)" xlink:href="#a" />
+                    <use width="30" height="20" transform="matrix(16 -19.968 19.968 16 256 230.4)" xlink:href="#a" />
+                  </svg>
+                  中文 (繁體)
+                </div>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <button data-collapse-toggle="navbar-language" type="button"
+          class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+          aria-controls="navbar-language" aria-expanded="false">
+          <span class="sr-only">Open main menu</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M1 1h15M1 7h15M1 13h15" />
+          </svg>
+        </button>
+
+
+
+      </div>
+      <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-language">
+        <ul
+          class="flex md:items-center flex-col font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 dark:bg-slate-800 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white  dark:border-gray-700">
+          <li>
+            <a href="../index.html"
+              class="block py-2 px-3 text-white bg-red-500 rounded-sm md:bg-transparent md:text-red-500 md:p-0 md:dark:text-cyan-600"
+              aria-current="page">الرئيسية</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3 md:p-0 text-gray-700 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-red-500 dark:text-gray-300 md:dark:hover:text-cyan-600 dark:hover:bg-gray-700 dark:hover:text-red-400 md:dark:hover:bg-transparent dark:border-gray-700">الدورات</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3 md:p-0 text-gray-700 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-red-500 dark:text-gray-300 md:dark:hover:text-cyan-600 dark:hover:bg-gray-700 dark:hover:text-red-400 md:dark:hover:bg-transparent dark:border-gray-700">
+              الخدمات
+            </a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3 md:p-0 text-gray-700 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-red-500 dark:text-gray-300 md:dark:hover:text-cyan-600 dark:hover:bg-gray-700 dark:hover:text-red-400 md:dark:hover:bg-transparent dark:border-gray-700">المدونة</a>
+          </li>
+          <li>
+            <a href="#"
+              class="block py-2 px-3 md:p-0 text-gray-700 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-red-500 dark:text-gray-300 md:dark:hover:text-cyan-600 dark:hover:bg-gray-700 dark:hover:text-red-400 md:dark:hover:bg-transparent dark:border-gray-700">اتصل
+              بنا</a>
+          </li>
+          <li class="mr-5">
+            <button id="theme-toggle" type="button"
+              class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none rounded-lg text-sm p-2.5">
+              <i id="theme-toggle-dark-icon" class="ri-moon-line hidden text-xl"></i>
+              <i id="theme-toggle-light-icon" class="ri-sun-line hidden text-xl"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- End Navbar Section -->
+
+
+  <!-- Start breadcrumb section -->
+ <section class="breadcrumb-bg h-40 bg-gray-100 dark:bg-slate-800">
+        <div class="max-w-screen-xl mx-auto flex justify-between items-center p-4 md:p-0 h-full">
+             <nav class="flex" aria-label="Breadcrumb">
+        <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
+          <li class="inline-flex items-center">
+            <a href="index.html"
+              class="inline-flex items-center text-sm font-medium text-gray-600 hover:text-red-600 dark:text-gray-300 dark:hover:text-cyan-600">
+              <svg class="w-3 h-3 me-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                viewBox="0 0 20 20">
+                <path
+                  d="m19.707 9.293-2-2-7-7a1 1 0 0 0-1.414 0l-7 7-2 2a1 1 0 0 0 1.414 1.414L2 10.414V18a2 2 0 0 0 2 2h3a1 1 0 0 0 1-1v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4a1 1 0 0 0 1 1h3a2 2 0 0 0 2-2v-7.586l.293.293a1 1 0 0 0 1.414-1.414Z" />
+              </svg>
+              الرئيسية
+            </a>
+          </li>
+          <li>
+            <div class="flex items-center">
+              <svg class="rtl:rotate-180 w-3 h-3 text-gray-400 mx-1" aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="m1 9 4-4-4-4" />
+              </svg>
+              <a href="#"
+                class="ms-1 text-sm font-medium text-gray-600 hover:text-red-600 md:ms-2 dark:text-gray-300 dark:hover:text-cyan-600">المقالات</a>
+            </div>
+          </li>
+          <li aria-current="page">
+            <div class="flex items-center">
+              <svg class="rtl:rotate-180 w-3 h-3 text-gray-400 mx-1" aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="m1 9 4-4-4-4" />
+              </svg>
+              <span class="ms-1 text-sm font-medium text-red-400 md:ms-2 dark:text-cyan-600"> مهارات المستقبل المطلوبة
+              </span>
+            </div>
+          </li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+  <!-- End breadcrumb section -->
+
+  <!-- Start Blog-Content Section -->
+  <section class="blog-content  dark:bg-slate-900 pb-7">
+    <div
+      class="inner-content max-w-screen-xl mx-auto flex flex-col md:flex-row justify-between px-2 md:px-0 gap-5 dark:bg-slate-900">
+      <div class="content grow w-full md:w-[75%] text-gray-700 dark:text-gray-300 my-5 p-5 md:p-0">
+        <img src="dist/assets/img/blogs/skill-development.jpg" class="w-full rounded-t-[10px] object-cover" alt="">
+        <h1 class="text-3xl font-bold text-red-400 dark:text-cyan-600 my-5">مهارات المستقبل المطلوبة في سوق العمل</h1>
+        <div class="meta-data flex flex-wrap text-sm text-gray-500 dark:text-gray-400 mb-5 gap-5">
+          <i class="fa-regular fa-user"></i>
+          <span class="me-2">بقلم: أحمد محمد</span>
+          <i class="fa-regular fa-calendar"></i>
+          <span class="me-2">تاريخ النشر: 15 سبتمبر 2025</span>
+          <i class="fa-regular fa-folder-open"></i>
+          <span class="me-2">التصنيف: تطوير الذات</span>
+          <i class="fa-regular fa-comments"></i>
+          <span class="me-2">5 تعليقات</span>
+        </div>
+        <p class="mb-5">
+          في عالم يتغير بسرعة، تصبح مهارات المستقبل أكثر أهمية من أي وقت مضى. مع تقدم التكنولوجيا وتطور الصناعات، يحتاج
+          الأفراد إلى تطوير مهارات جديدة للبقاء في سوق العمل التنافسي. في هذا المقال، سنستعرض بعض المهارات التي ستكون
+          مطلوبة بشدة في المستقبل وكيف يمكن للأفراد تطويرها.
+
+        </p>
+        <p class="mb-5">
+          1. **الذكاء الاصطناعي وتعلم الآلة**: مع تزايد استخدام الذكاء الاصطناعي في مختلف الصناعات، يصبح فهم كيفية عمل
+          هذه التقنيات وكيفية تطبيقها مهارة حيوية. يمكن للأفراد تعلم أساسيات البرمجة والخوارزميات لتطوير هذه المهارات.
+
+        </p>
+        <p class="mb-5">
+          2. **التحليل البياني والبيانات الضخمة**: القدرة على تحليل البيانات واستخلاص الأفكار منها ستكون مهارة مطلوبة
+          بشدة. يمكن للأفراد تعلم أدوات التحليل البياني مثل Python وR، بالإضافة إلى فهم مفاهيم البيانات الضخمة.
+        </p>
+        <p class="mb-5">
+          3. **التفكير النقدي وحل المشكلات**: في عالم معقد ومتغير، يصبح التفكير النقدي وحل المشكلات مهارة أساسية. يمكن
+          للأفراد تحسين هذه المهارات من خلال المشاركة في أنشطة تتطلب التفكير الإبداعي واتخاذ القرارات.
+        </p>
+        <p class="mb-5">
+          4. **التواصل الفعال**: القدرة على التواصل بوضوح وفعالية مع الآخرين، سواء كان ذلك كتابيًا أو شفهيًا، ستكون
+          مهارة لا غنى عنها. يمكن للأفراد تحسين مهارات التواصل من خلال التدريب والممارسة المستمرة.
+        </p>
+        <p class="mb-5">
+          5. **المرونة والتكيف**: في بيئة عمل متغيرة، يصبح التكيف مع التغييرات والمرونة في التعامل مع المواقف الجديدة
+          مهارة حيوية. يمكن للأفراد تطوير هذه المهارات من خلال تجربة أشياء جديدة وتعلم كيفية التعامل مع التحديات.
+        </p>
+        <p class="mb-5">
+          6. **المهارات الرقمية**: مع تزايد الاعتماد على التكنولوجيا، تصبح المهارات الرقمية مثل استخدام البرمجيات
+          المختلفة، وإدارة المحتوى الرقمي، والتسويق الرقمي مهارات أساسية. يمكن للأفراد تعلم هذه المهارات من خلال الدورات
+          التدريبية عبر الإنترنت.
+        </p>
+        <p class="mb-5">
+          في الختام، تطوير مهارات المستقبل يتطلب جهدًا مستمرًا واستعدادًا للتعلم والتكيف مع التغييرات. من خلال الاستثمار
+          في تطوير هذه المهارات، يمكن للأفراد تعزيز فرصهم في سوق العمل والبقاء على اطلاع بأحدث الاتجاهات والتقنيات.
+        </p>
+        <div class="navigation flex justify-between mt-10 border-t pt-4">
+          <a href="#" class="text-red-500 dark:text-cyan-600 hover:underline"><i
+              class="fa-solid fa-arrow-right me-2"></i> المقال السابق</a>
+          <a href="#" class="text-red-500 dark:text-cyan-600 hover:underline">المقال التالي <i
+              class="fa-solid fa-arrow-left ms-2"></i></a>
+        </div>
+        <div>
+          <p class="text-red-500 dark:text-cyan-600 font-bold mt-10">
+            اضف تعليقاً
+          </p>
+          <p class="mt-2">
+            عليك <a href="#" class="text-red-500 dark:text-cyan-600">تسجيل الدخول</a> لموقعنا لتتمكن من التعليق
+          </p>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div
+        class="sidebar w-full h-full  md:w-[25%] shrink-0 bg-gray-100 dark:bg-slate-800 text-gray-700 dark:text-gray-300  rounded-b-[10px] mt-8 md:mt-0 p-5 ">
+        <h2 class="text-xl font-bold text-red-400 dark:text-cyan-600 mt-5">التصنيفات</h2>
+        <ul class="list-disc mt-3 text-sm text-left rtl:text-right mr-4 ">
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#"> البيانات الضخمة
+              والتحليلات</a></li>
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#"> الذكاء الاصطناعي
+              وتعلم الآلة</a></li>
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#"> الحوسبة السحابية</a>
+          </li>
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#"> الأمن السيبراني</a>
+          </li>
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#"> التصميم وتجربة
+              المستخدم</a></li>
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#"> العمل الحر وريادة
+              الأعمال الرقمية</a></li>
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#"> تطوير البرمجيات</a>
+          </li>
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#"> مهارات التواصل
+              والقيادة </a></li>
+        </ul>
+
+        <h2 class="text-xl font-bold text-red-400 dark:text-cyan-600 pt-6">الأرشيف</h2>
+        <ul class="list-disc mt-3 text-sm text-left rtl:text-right mr-4">
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#">سبتمبر 2025 – مستقبل
+              مهارات سوق العمل</a></li>
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#">أغسطس 2025 – دور
+              التعليم الرقمي</a></li>
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#">مارس 2025 – مستقبل
+              الذكاء الاصطناعي</a></li>
+          <li class="mb-3 hover:text-red-500 dark:hover:text-cyan-600 cursor-pointer"><a href="#">فبراير 2025 – مستقبل
+              التقنية</a></li>
+        </ul>
+
+
+      </div>
+    </div>
+
+  </section>
+  <!-- End Content Section -->
+
+  <!-- Start related blogs -->
+  <div class="related-blogs dark:bg-slate-900 py-[50px] md:py-[50px] p-5 md:p-0">
+
+    <h2 class="max-w-screen-xl mx-auto text-3xl text-red-500 dark:text-cyan-600 font-bold "> قد يعجبك أيضاً:</h2>
+    <div class="swiper  max-w-screen-xl mx-auto mt-6 p-4 md:p-0 ">
+  <div class="swiper-wrapper pb-10">
+    
+ <a href="single-post.html" class="block swiper-slide">
+        <div class="rounded overflow-hidden shadow-lg flex flex-col dark:bg-slate-700 cursor-pointer">
+          <div class="relative">
+            <img class="w-full h-64 object-cover" src="dist/assets/img/blogs/ai-learning.jpg" alt="AI in Education">
+            <div class="absolute inset-0 bg-gray-900 opacity-25 hover:bg-transparent transition duration-300"></div>
+            <div class="text-xs absolute top-0 right-0 bg-red-400 dark:bg-cyan-600 px-4 py-2 text-white mt-3 mr-3">
+              الذكاء الاصطناعي
+            </div>
+          </div>
+          <div class="px-6 py-4 mb-auto text-center text-gray-700 dark:text-gray-300 dark:bg-slate-900">
+            <h3 class="text-xl font-bold text-red-400 dark:text-cyan-600 my-5"> دور AI في التعليم</h3>
+            <p class="text-sm my-5">كيف يمكن للذكاء الاصطناعي أن يسهل التعلم ويجعل العملية أكثر تفاعلية ومرونة.</p>
+          </div>
+          <div class="px-6 py-3 flex justify-between items-center bg-gray-200 dark:bg-slate-700">
+            <span class="flex items-center gap-2 text-xs text-gray-700 dark:text-gray-300">
+              <img src="dist/assets/img/profiles/jese-leos.jpg" class="w-10 rounded-full" alt="">
+              <span>محمد علي</span>
+            </span>
+            <span class="text-xs text-gray-700 dark:text-gray-300">SEP-4-2025</span>
+          </div>
+        </div>
+        </a>
+     
+         <a href="single-post.html" class="block swiper-slide">
+        <div class="rounded overflow-hidden shadow-lg flex flex-col dark:bg-slate-700 cursor-pointer">
+          <div class="relative">
+            <img class="w-full h-64 object-cover" src="dist/assets/img/blogs/online-courses.jpg" alt="Online Courses">
+            <div class="absolute inset-0 bg-gray-900 opacity-25 hover:bg-transparent transition duration-300"></div>
+            <div class="text-xs absolute top-0 right-0 bg-red-400 dark:bg-cyan-600 px-4 py-2 text-white mt-3 mr-3">
+              التعليم الرقمي
+            </div>
+          </div>
+          <div class="px-6 py-4 mb-auto text-center text-gray-700 dark:text-gray-300 dark:bg-slate-900">
+            <h3 class="text-xl font-bold text-red-400 dark:text-cyan-600 my-5">مستقبل الدورات عبر الإنترنت</h3>
+            <p class="text-sm my-5">أهمية الدورات الإلكترونية ودورها في تطوير المهارات في وقت قصير.</p>
+          </div>
+          <div class="px-6 py-3 flex justify-between items-center bg-gray-200 dark:bg-slate-700">
+            <span class="flex items-center gap-2 text-xs text-gray-700 dark:text-gray-300">
+              <img src="dist/assets/img/profiles/michael-gouch.jpg" class="w-10 rounded-full" alt="">
+              <span>عثمان أحمد</span>
+            </span>
+            <span class="text-xs text-gray-700 dark:text-gray-300">SEP-10-2025</span>
+          </div>
+        </div>
+        </a>
+       
+           <a href="single-post.html" class="block swiper-slide">
+        <div class="rounded overflow-hidden shadow-lg flex flex-col dark:bg-slate-700 cursor-pointer">
+          <div class="relative">
+            <img class="w-full h-64 object-cover" src="dist/assets/img/blogs/1.jpg" alt="Student Success">
+            <div class="absolute inset-0 bg-gray-900 opacity-25 hover:bg-transparent transition duration-300"></div>
+            <div class="text-xs absolute top-0 right-0 bg-red-400 dark:bg-cyan-600 px-4 py-2 text-white mt-3 mr-3">
+              تطوير المهارات
+            </div>
+          </div>
+          <div class="px-6 py-4 mb-auto text-center text-gray-700 dark:text-gray-300 dark:bg-slate-900">
+            <h3 class="text-xl font-bold text-red-400 dark:text-cyan-600 my-5">أفضل الطرق لنجاح الطلاب</h3>
+            <p class="text-sm my-5">خطوات عملية لإدارة وقتك وتحقيق النجاح الأكاديمي في التعليم الإلكتروني.</p>
+          </div>
+           <div class="px-6 py-3 flex justify-between items-center bg-gray-200 dark:bg-slate-700">
+            <span class="flex items-center gap-2 text-xs text-gray-700 dark:text-gray-300">
+              <img src="dist/assets/img/profiles/neil-sims.jpg" class="w-10 rounded-full" alt="">
+              <span>علي خالد</span>
+            </span>
+            <span class="text-xs text-gray-700 dark:text-gray-300">SEP-15-2025</span>
+          </div>
+        </div>
+       </a>
+        <!-- CARD 4 -->
+         <a href="single-post.html" class="block swiper-slide">
+        <div class="rounded overflow-hidden shadow-lg flex flex-col dark:bg-slate-700 cursor-pointer">
+          <div class="relative">
+            <img class="w-full h-64 object-cover" src="dist/assets/img/blogs/teachers.jpg" alt="Teachers Role">
+            <div class="absolute inset-0 bg-gray-900 opacity-25 hover:bg-transparent transition duration-300"></div>
+            <div class="text-xs absolute top-0 right-0 bg-red-400 dark:bg-cyan-600 px-4 py-2 text-white mt-3 mr-3">
+              التعليم الحديث
+            </div>
+          </div>
+         <div class="px-6 py-4 mb-auto text-center text-gray-700 dark:text-gray-300 dark:bg-slate-900">
+            <h3 class="text-xl font-bold text-red-400 dark:text-cyan-600 my-5"> المعلم في المنصات الرقمية</h3>
+            <p class="text-sm my-5">كيف يتغير دور المعلم من مجرد مُلقن إلى مرشد وموجّه في بيئة التعلم التفاعلي.</p>
+          </div>
+           <div class="px-6 py-3 flex justify-between items-center bg-gray-200 dark:bg-slate-700">
+            <span class="flex items-center gap-2 text-xs text-gray-700 dark:text-gray-300">
+              <img src="dist/assets/img/profiles/karen-nelson.jpg" class="w-10 rounded-full" alt="">
+              <span>سهى علي</span>
+            </span>
+            <span class="text-xs text-gray-700 dark:text-gray-300">SEP-20-2025</span>
+          </div>
+        </div>
+        </a>
+  </div>
+ <!-- Navigation -->
+    <div class="btn-controls flex justify-center items-center gap-3 w-full md:top-[90%]  absolute md:px-50 z-50 md:pb-36">
+      <div class="btn-next w-[50px] h-[50px] bg-red-500 dark:bg-cyan-600 text-white p-3 rounded-full cursor-pointer hover:bg-red-600 dark:hover:bg-cyan-500 transition">
+        <i class="fa-regular fa-circle-right text-xl"></i>
+      </div>
+      <div class="btn-prev w-[50px] h-[50px] bg-red-500 dark:bg-cyan-600 text-white p-3 rounded-full cursor-pointer hover:bg-red-600 dark:hover:bg-cyan-500 transition">
+        <i class="fa-regular fa-circle-left text-xl"></i>
+      </div>
+    </div>
+
+    </div>
+  </div>
+  <!-- Endrelated courses -->
+
+
+  <!-- Start Footer Section  -->
+  <footer class="footer border-t-4 border-t-red-500 dark:border-t-cyan-600 bg-slate-800 pt-12 pb-20"
+    style="background-image: url('dist/assets/img/footer-bg.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+    <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 px-2 md:px-0 gap-8">
+
+      <div class="f-section">
+        <h3 class="text-2xl font-bold text-red-500 dark:text-cyan-600 mb-4">أفق الذكاء التقنية</h3>
+        <p class=" text-gray-300 leading-8 gap-4 w-[90%]">
+          منصة تعليمية رائدة في مجال الذكاء الاصطناعي وتطوير المهارات الرقمية، تهدف إلى تمكين الأفراد من خلال
+          تقديم دورات تدريبية متخصصة ومحتوى تعليمي عالي الجودة.
+        </p>
+      </div>
+
+      <div class="f2-section">
+        <h3 class="text-2xl font-bold text-red-500 dark:text-cyan-600 mb-4">روابط سريعة</h3>
+        <ul class="flex flex-col gap-4  text-gray-300">
+          <li><a href="#" class="hover:text-red-500 dark:hover:text-cyan-600 transition">الرئيسية</a></li>
+          <li><a href="#" class="hover:text-red-500 dark:hover:text-cyan-600 transition">الدورات</a></li>
+          <li><a href="#" class="hover:text-red-500 dark:hover:text-cyan-600 transition">المقالات</a></li>
+          <li><a href="#" class="hover:text-red-500 dark:hover:text-cyan-600 transition">اتصل بنا</a></li>
+        </ul>
+      </div>
+
+      <div class="f3-section">
+        <h3 class="text-2xl font-bold text-red-500 dark:text-cyan-600 mb-4">أهم الدبلومات</h3>
+        <ul class="flex flex-col gap-4  text-gray-300">
+          <li><a href="#" class="hover:text-red-500 dark:hover:text-cyan-600 transition">دبلومة الذكاء الاصطناعي</a>
+          </li>
+          <li><a href="#" class="hover:text-red-500 dark:hover:text-cyan-600 transition">دبلومة تعلم الآلة</a></li>
+          <li><a href="#" class="hover:text-red-500 dark:hover:text-cyan-600 transition">دبلومة تحليل البيانات</a></li>
+          <li><a href="#" class="hover:text-red-500 dark:hover:text-cyan-600 transition">دبلومة الأمن السيبراني</a></li>
+        </ul>
+      </div>
+
+      <div class="f4-section">
+        <h3 class="text-2xl font-bold text-red-500 dark:text-cyan-600 mb-4"> النشرة البريدية</h3>
+        <p class="text-gray-300 leading-9 mb-4">
+          اشترك في النشرة البريدية للحصول على أحدث المقالات والدورات مباشرة إلى بريدك الإلكتروني.
+        </p>
+        <form action="" class="flex w-full gap-2">
+          <input type="email" placeholder="ادخل بريدك الإلكتروني"
+            class="grow border  px-4 py-3 rounded-lg focus:outline-none border-gray-600 bg-gray-700 placeholder:text-gray-300 dark:focus:ring-cyan-600 transition">
+          <button
+            class="px-6 py-3 rounded-lg text-red-400 border border-red-400 font-semibold hover:bg-red-500 hover:text-white dark:text-cyan-600 dark:border-cyan-600 dark:hover:bg-cyan-600 transition">
+            اشتراك
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="max-w-screen-xl mx-auto text-center border-t border-gray-600 mt-10 ">
+      <p class="text-center text-gray-300 mt-4 text-sm">
+        &copy; 2025 أفق الذكاء التقنية. جميع الحقوق محفوظة.
+      </p>
+      <div class="social flex items-center justify-center mt-4 gap-4 ">
+        <a href="#" class="text-xl text-gray-300 hover:text-red-500 dark:hover:text-cyan-600 mx-2 transition"><i
+            class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="text-xl text-gray-300 hover:text-red-500 dark:hover:text-cyan-600 mx-2 transition"><i
+            class="fa-brands fa-square-x-twitter"></i></a>
+        <a href="#" class="text-xl text-gray-300 hover:text-red-500 dark:hover:text-cyan-600 mx-2 transition"><i
+            class="fa-brands fa-linkedin"></i></a>
+        <a href="#" class="text-xl text-gray-300 hover:text-red-500 dark:hover:text-cyan-600 mx-2 transition"><i
+            class="fa-brands fa-square-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+  <!-- End Footer Section  -->
+
+   <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="dist/assets/js/flowbite.min.js"></script>
+  <script src="dist/assets/js/script.js"></script>
+</body>
+
+</html>
